@@ -136,6 +136,26 @@ Ferramentas, bots e experimentos - abre, lê e roda:
 
 Também publico workflows no **[n8n Creator Hub](https://n8n.io/creators/holvvx)** como Verified Creator.
 
+### 🧪 Demos conceituais · [Ascension Tecnologias](https://ascn.codes)
+
+Sites de demonstração da Ascension com marcas, contatos e endereços fictícios. São estudos de direção visual e de interação, todos sem dependência externa e com os assets no próprio repositório. Clona, abre o `index.html` e roda.
+
+[![ascn.codes](https://img.shields.io/badge/ascn.codes-7447C4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ascn.codes)
+[![Instagram](https://img.shields.io/badge/@ascn.codes-38205D?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ascn.codes)
+
+| Demo | O que mostra | Linha |
+|---|---|---|
+| **[ai-app-rescue-kit](https://github.com/Encryptedx00x/ascn-demo-ai-app-rescue-kit)** | Antes e depois interativo de um app gerado por IA estabilizado em 7 dias. | Premium |
+| **[clinica-noctis-3d](https://github.com/Encryptedx00x/ascn-demo-clinica-noctis-3d)** | Clínica em tom editorial escuro, escultura 3D local e triagem guiada. | Imersivo · 3D |
+| **[garagem-47](https://github.com/Encryptedx00x/ascn-demo-garagem-47)** | Oficina automotiva contada em capítulos visuais, com fluxo de agendamento. | Motion |
+| **[deu-match-commerce](https://github.com/Encryptedx00x/ascn-demo-deu-match-commerce)** | Social commerce: catálogo, simulação de pedido no WhatsApp e Pix. | Motion |
+| **[atelier-lumiere](https://github.com/Encryptedx00x/ascn-demo-atelier-lumiere)** | Clínica odontológica editorial com tipografia self-hosted. | Editorial |
+| **[forno-amora](https://github.com/Encryptedx00x/ascn-demo-forno-amora)** | Confeitaria artesanal com montador de caixa em JS puro. | Editorial |
+| **[meridiano-mecanica](https://github.com/Encryptedx00x/ascn-demo-meridiano-mecanica)** | Oficina em formato de revista, layout limpo e fontes locais. | Editorial |
+| **[instituto-veritas](https://github.com/Encryptedx00x/ascn-demo-instituto-veritas)** | Urologia premium com triagem de disponibilidade. | Premium |
+| **[atelie-carvalho](https://github.com/Encryptedx00x/ascn-demo-atelie-carvalho)** | Marcenaria sob medida com orçamento guiado e fallback sem JS. | Essencial |
+| **[oficina-bairro](https://github.com/Encryptedx00x/ascn-demo-oficina-bairro)** | Oficina de bairro focada em clareza no celular e contato direto. | Essencial |
+
 ---
 
 ## `> history --jobs tech`
